@@ -1,0 +1,21 @@
+{
+  "name": "Chafik Studio",
+  "short_name": "Chafik Studio",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "description": "Chafik Studio Portfolio",
+  "icons": [
+    {
+      "src": "images/app-icon.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "images/app-icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
